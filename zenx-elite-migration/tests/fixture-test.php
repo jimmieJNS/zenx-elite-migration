@@ -8,6 +8,8 @@
  * Run: php tests/fixture-test.php   (exit 0 = pass)
  */
 declare(strict_types=1);
+if (PHP_SAPI !== 'cli') { http_response_code(403); die('Illegal Access'); }
+
 require dirname(__DIR__) . '/zenx-elite-migration.php';
 
 $failures = [];

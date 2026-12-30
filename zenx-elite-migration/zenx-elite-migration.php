@@ -39,6 +39,8 @@
  */
 
 declare(strict_types=1);
+if (!defined('IS_ADMIN_FLAG') && PHP_SAPI !== 'cli') { die('Illegal Access'); }
+
 
 const ZEM_VERSION = '1.0.0';
 
